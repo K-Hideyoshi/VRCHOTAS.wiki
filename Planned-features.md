@@ -8,4 +8,8 @@
 - Controller pose preview window.
 
 ## Mixed Device Mode
-- Allow using 1 real controller along with 1 virtual controller simultaneously.
+- Allow using 1 real controller while another one remains virtual.
+
+## Record & Replay Action
+- User can record a pose/action sequence using real controllers
+- Replay the sequence by trigger mapped action
