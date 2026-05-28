@@ -11,5 +11,5 @@
 - Allow using 1 real controller while another one remains virtual.
 
 ## Record & Replay Action
-- User can record a pose/action sequence using real controllers
-- Replay the sequence by trigger mapped action
+- Record a pose/action sequence from real controllers
+- Replay the sequence on virtual controllers by trigger mapped action
