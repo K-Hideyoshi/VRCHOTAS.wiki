@@ -7,5 +7,5 @@
 - Coordinate frame (Extrinsic or Intrinsic) selection.
 - Controller pose preview window.
 
-## Mixed Output Mode
+## Mixed Device Mode
 - Allow using 1 real controller along with 1 virtual controller simultaneously.
