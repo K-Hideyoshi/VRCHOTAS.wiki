@@ -5,6 +5,7 @@
 ## Button to Keyboard Mapping
 
 ## VR Overlay
+_Planned at 1.3.0_
 
 ## Save Hand Pose to config
 
