@@ -1,9 +1,11 @@
 ## Record & Replay Action (VR Controller)
+_Planned at 1.4.0_
 - Add a new hotkey: Record VR Pose
 - Record a pose/action sequence from real VR controllers
 - Replay the sequence on virtual controllers by trigger mapped action
 
 ## Record & Replay Action (Direct Input Device)
+_Planned at 1.4.0_
 - Add a new hotkey: Record Device Input
 - Record a pose/action sequence from DirectInput Device
 - Replay the sequence as if performed on the device by trigger mapped action
@@ -25,6 +27,7 @@ _Planned at 1.3.0_
 
 
 ## Save Hand Pose to config
+_Planned at 1.3.0_
 - Add a new VR Pose Action: Save Hand Pose
 - Saving virtual controller position and rotation anchor point to config file
 - Restore saved anchor to virtual controller when config is loaded
