@@ -28,7 +28,6 @@ _Planned at 1.3.0_
 
 ## Save Hand Pose to config
 _Planned at 1.3.0_
-- Add a new VR Pose Action: Save Hand Pose
-- Saving virtual controller position and rotation anchor point to config file
+- Saving virtual controller position and rotation anchor point to file for each config
 - Restore saved anchor to virtual controller when config is loaded
 
