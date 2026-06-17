@@ -3,7 +3,7 @@
   <img src="" alt="VRCHOTAS Banner" width="600">
 </p>
 
-<h1 align="center">🎮 VRCHOTAS</h1>
+<h1 align="center">VRCHOTAS</h1>
 
 <br>
 
