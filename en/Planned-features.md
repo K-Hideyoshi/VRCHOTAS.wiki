@@ -1,6 +1,6 @@
 # Planned Features
 
-> [中文版](Planned-features-zh)
+> [中文版](zh/Planned-features)
 
 ---
 

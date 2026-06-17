@@ -1,6 +1,6 @@
 # 快速入门指南
 
-> [English Version](Getting-Started-en)
+> [English Version](en/Getting-Started)
 
 ---
 

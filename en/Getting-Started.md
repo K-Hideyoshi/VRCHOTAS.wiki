@@ -1,6 +1,6 @@
 # Getting Started Guide
 
-> [中文版](Getting-Started-zh)
+> [中文版](zh/Getting-Started)
 
 ---
 

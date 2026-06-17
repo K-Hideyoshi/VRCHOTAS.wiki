@@ -8,8 +8,8 @@
 
 | 语言 | Language |
 |------|----------|
-| 🇨🇳 [**中文文档**](Home-zh) | 简体中文使用手册 |
-| 🇬🇧 [**English Docs**](Home-en) | English user manual |
+| 🇨🇳 [**中文文档**](zh/Home) | 简体中文使用手册 |
+| 🇬🇧 [**English Docs**](en/Home) | English user manual |
 
 ---
 

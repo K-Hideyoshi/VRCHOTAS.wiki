@@ -1,6 +1,6 @@
 # Features Overview
 
-> [中文版](Features-zh)
+> [中文版](zh/Features)
 
 ---
 
@@ -57,7 +57,7 @@ Mapping is the core functionality of VRCHOTAS. A **mapping** defines "which phys
 | 🔄 **Pose Reset** | One-click reset VR controller to anchor position |
 | ⌨️ **Keyboard Input** | Send physical inputs as keyboard key presses to specific windows |
 
-👉 Detailed tutorial: [Mapping Guide](Mapping-Guide-en)
+👉 Detailed tutorial: [Mapping Guide](en/Mapping-Guide)
 
 ---
 
@@ -65,16 +65,13 @@ Mapping is the core functionality of VRCHOTAS. A **mapping** defines "which phys
 
 Create multiple **mapping configuration profiles** to quickly switch between different games or usage scenarios.
 
-[IMAGE: File menu showing config list submenu with multiple configuration names]
-
 - **New Config** — Create a blank configuration from scratch
 - **Save (Ctrl+S)** — Save changes to the current configuration
 - **Save As** — Save current mappings as a new configuration
 - **Load Config** — Quickly switch configurations from the menu
 - **Set as Default** — Specify which config auto-loads at startup
-- **Config Folder** — Open the configuration files directory in one click
 
-👉 Details: [Configuration](Configuration-en)
+👉 Details: [Configuration](en/Configuration)
 
 ---
 
@@ -84,9 +81,8 @@ The **Master Switch** button in the center of the main window is the global cont
 
 [IMAGE: Master Switch button in both states — green (ON) and gray (OFF)]
 
-- **ON (green)**: All enabled mappings work normally — physical inputs are converted to VR inputs in real time
-- **OFF (gray)**: All mappings are paused — physical device inputs no longer affect VR controllers
-- Use case: quickly disconnect when you don't need VR control, such as preventing accidental input while on desktop
+- **ON (green)**: All enabled mappings work normally
+- **OFF (gray)**: All mappings are paused
 
 ---
 
@@ -94,17 +90,13 @@ The **Master Switch** button in the center of the main window is the global cont
 
 VRCHOTAS provides 3 global hotkeys so you can switch configurations or toggle mappings without taking off your headset.
 
-[IMAGE: Preferences window showing Hotkey configuration tab]
-
 | Hotkey | Function |
 |--------|----------|
-| **Previous Config** | Switch to the previous mapping configuration in the list |
-| **Next Config** | Switch to the next mapping configuration in the list |
+| **Previous Config** | Switch to the previous mapping configuration |
+| **Next Config** | Switch to the next mapping configuration |
 | **Toggle Master Switch** | Enable/disable all mappings |
 
-Hotkeys can be bound to **keyboard combinations** (with Ctrl/Shift/Alt modifiers) or **game device buttons**.
-
-👉 Details: [Hotkeys](Hotkeys-en)
+👉 Details: [Hotkeys](en/Hotkeys)
 
 ---
 
@@ -114,14 +106,10 @@ When you're in VR, VRCHOTAS can display useful information in your field of view
 
 [IMAGE: VR headset view showing the overlay status indicator and a toast notification]
 
-**Two display types:**
+- **Status Indicator** — A small, always-visible marker
+- **Toast Notifications** — Temporary popup messages
 
-- **Status Indicator** — A small, always-visible marker showing whether mappings are active
-- **Toast Notifications** — Temporary popup messages shown when switching configurations or toggling the master switch
-
-The overlay's position, size, color, and opacity are all customizable.
-
-👉 Details: [VR Overlay](VR-Overlay-en)
+👉 Details: [VR Overlay](en/VR-Overlay)
 
 ---
 
@@ -129,15 +117,9 @@ The overlay's position, size, color, and opacity are all customizable.
 
 Pose mapping lets you control the VR controller's **3D position and rotation** using physical device axes.
 
-[IMAGE: Pose Preview window showing real-time 3D axis visualization with position coordinates and Euler angles]
+[IMAGE: Pose Preview window showing real-time 3D axis visualization]
 
-The Pose Preview window provides real-time visualization:
-- 3D axis display (X red, Y green, Z blue)
-- Position coordinates (X, Y, Z)
-- Euler angles (Yaw/Pitch/Roll)
-- Velocity vectors (Linear/Angular)
-
-👉 Details: [Pose Mapping](Pose-Mapping-en)
+👉 Details: [Pose Mapping](en/Pose-Mapping)
 
 ---
 
@@ -148,6 +130,5 @@ The log window helps you understand the software's running state and troubleshoo
 [IMAGE: Log window showing timestamped entries with different severity colors]
 
 - **Real-time log** — Displays all software events with timestamps
-- **Four-level filtering** — Debug, Info, Warning, Error — filter by severity
+- **Four-level filtering** — Debug, Info, Warning, Error
 - **Auto-scroll** — Latest log entries scroll into view automatically
-- **Log folder** — Open the log file directory in one click

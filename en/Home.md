@@ -2,7 +2,7 @@
 
 [IMAGE: VRCHOTAS banner — a HOTAS joystick alongside a VR headset with virtual controllers visible in SteamVR]
 
-> [中文版](Home-zh)
+> [中文版](zh/Home)
 
 ---
 
@@ -28,7 +28,7 @@ Whether you want to fly aircraft in VRChat using a flight stick, or use your gam
 3. **Verify your device** appears in the device monitor, create a mapping
 4. **Start SteamVR**, turn on the Master Switch — your physical device is now a VR controller!
 
-👉 See: [Getting Started Guide](Getting-Started-en)
+👉 See: [Getting Started Guide](en/Getting-Started)
 
 ---
 
@@ -36,15 +36,15 @@ Whether you want to fly aircraft in VRChat using a flight stick, or use your gam
 
 | Page | Content |
 |------|---------|
-| [Getting Started](Getting-Started-en) | First-time setup walkthrough |
-| [Features](Features-en) | Structured overview of all features |
-| [Mapping Guide](Mapping-Guide-en) | 🔑 Complete mapping system tutorial |
-| [Configuration](Configuration-en) | Save, switch, and manage mapping profiles |
-| [Preferences](Preferences-en) | Hotkeys, Euler angles, controller modes, and more |
-| [VR Overlay](VR-Overlay-en) | In-headset status indicators and notifications |
-| [Hotkeys](Hotkeys-en) | Global hotkey configuration |
-| [Pose Mapping](Pose-Mapping-en) | VR controller position and rotation control |
-| [Troubleshooting](Troubleshooting-en) | Common issues and solutions |
+| [Getting Started](en/Getting-Started) | First-time setup walkthrough |
+| [Features](en/Features) | Structured overview of all features |
+| [Mapping Guide](en/Mapping-Guide) | 🔑 Complete mapping system tutorial |
+| [Configuration](en/Configuration) | Save, switch, and manage mapping profiles |
+| [Preferences](en/Preferences) | Hotkeys, Euler angles, controller modes, and more |
+| [VR Overlay](en/VR-Overlay) | In-headset status indicators and notifications |
+| [Hotkeys](en/Hotkeys) | Global hotkey configuration |
+| [Pose Mapping](en/Pose-Mapping) | VR controller position and rotation control |
+| [Troubleshooting](en/Troubleshooting) | Common issues and solutions |
 
 > 💡 New users: read in order — Getting Started → Features → Mapping Guide
 
