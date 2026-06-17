@@ -2,7 +2,7 @@
 
 [IMAGE: VRCHOTAS banner — 飞行摇杆与 VR 头显，SteamVR 中可见虚拟控制器]
 
-> [English Version](en/Home)
+> [English Version](Home-en)
 
 ---
 
@@ -28,7 +28,7 @@ VRCHOTAS 是一款免费开源的 Windows 桌面软件，能将你手中的物�
 3. **确认设备**在设备监视器中显示，创建一条映射
 4. **启动 SteamVR**，打开总开关 — 你的物理设备已变为 VR 控制器！
 
-👉 详见：[快速入门指南](zh/Getting-Started)
+👉 详见：[快速入门指南](Getting-Started-zh)
 
 ---
 
@@ -36,15 +36,15 @@ VRCHOTAS 是一款免费开源的 Windows 桌面软件，能将你手中的物�
 
 | 页面 | 内容 |
 |------|------|
-| [快速入门](zh/Getting-Started) | 首次安装与启动流程 |
-| [功能总览](zh/Features) | 所有功能的结构化介绍 |
-| [映射指南](zh/Mapping-Guide) | 🔑 映射系统的完整教程 |
-| [配置文件管理](zh/Configuration) | 保存、切换、管理映射配置 |
-| [偏好设置](zh/Preferences) | 热键、欧拉角、控制器模式等 |
-| [VR 叠加层](zh/VR-Overlay) | 头显内的状态提示与消息 |
-| [热键系统](zh/Hotkeys) | 全局快捷键配置 |
-| [姿态映射](zh/Pose-Mapping) | VR 手柄位置与旋转控制 |
-| [故障排查](zh/Troubleshooting) | 常见问题与解决方法 |
+| [快速入门](Getting-Started-zh) | 首次安装与启动流程 |
+| [功能总览](Features-zh) | 所有功能的结构化介绍 |
+| [映射指南](Mapping-Guide-zh) | 🔑 映射系统的完整教程 |
+| [配置文件管理](Configuration-zh) | 保存、切换、管理映射配置 |
+| [偏好设置](Preferences-zh) | 热键、欧拉角、控制器模式等 |
+| [VR 叠加层](VR-Overlay-zh) | 头显内的状态提示与消息 |
+| [热键系统](Hotkeys-zh) | 全局快捷键配置 |
+| [姿态映射](Pose-Mapping-zh) | VR 手柄位置与旋转控制 |
+| [故障排查](Troubleshooting-zh) | 常见问题与解决方法 |
 
 > 💡 建议新用户按顺序阅读：快速入门 → 功能总览 → 映射指南
 

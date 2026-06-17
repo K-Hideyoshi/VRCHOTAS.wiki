@@ -1,35 +1,35 @@
 # VRCHOTAS Wiki
 
 **🌐 Language | 语言**
-- [中文](zh/Home)
-- [English](en/Home)
+- [中文](Home-zh)
+- [English](Home-en)
 
 ---
 
 ## 📖 中文文档
-- [首页](zh/Home)
-- [快速入门](zh/Getting-Started)
-- [功能总览](zh/Features)
-- [映射指南](zh/Mapping-Guide)
-- [配置文件管理](zh/Configuration)
-- [偏好设置](zh/Preferences)
-- [VR 叠加层](zh/VR-Overlay)
-- [热键系统](zh/Hotkeys)
-- [姿态映射](zh/Pose-Mapping)
-- [故障排查](zh/Troubleshooting)
-- [计划中的功能](zh/Planned-features)
+- [首页](Home-zh)
+- [快速入门](Getting-Started-zh)
+- [功能总览](Features-zh)
+- [映射指南](Mapping-Guide-zh)
+- [配置文件管理](Configuration-zh)
+- [偏好设置](Preferences-zh)
+- [VR 叠加层](VR-Overlay-zh)
+- [热键系统](Hotkeys-zh)
+- [姿态映射](Pose-Mapping-zh)
+- [故障排查](Troubleshooting-zh)
+- [计划中的功能](Planned-features-zh)
 
 ---
 
 ## 📖 English Docs
-- [Home](en/Home)
-- [Getting Started](en/Getting-Started)
-- [Features](en/Features)
-- [Mapping Guide](en/Mapping-Guide)
-- [Configuration](en/Configuration)
-- [Preferences](en/Preferences)
-- [VR Overlay](en/VR-Overlay)
-- [Hotkeys](en/Hotkeys)
-- [Pose Mapping](en/Pose-Mapping)
-- [Troubleshooting](en/Troubleshooting)
-- [Planned Features](en/Planned-features)
+- [Home](Home-en)
+- [Getting Started](Getting-Started-en)
+- [Features](Features-en)
+- [Mapping Guide](Mapping-Guide-en)
+- [Configuration](Configuration-en)
+- [Preferences](Preferences-en)
+- [VR Overlay](VR-Overlay-en)
+- [Hotkeys](Hotkeys-en)
+- [Pose Mapping](Pose-Mapping-en)
+- [Troubleshooting](Troubleshooting-en)
+- [Planned Features](Planned-features-en)
