@@ -7,20 +7,13 @@
 
 <br>
 
-<table align="center">
-  <tr>
-    <td align="center" width="260">
-      <a href="Home-zh">
-        <h3>🇨🇳 中文文档</h3>
-      </a>
-      <p>简体中文使用手册</p>
-    </td>
-    <td align="center" width="260">
-      <a href="Home-en">
-        <h3>🇬🇧 English Docs</h3>
-      </a>
-      <p>English user manual</p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="Home-zh"><strong>🇨🇳 中文文档</strong></a>
+  &nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;
+  <a href="Home-en"><strong>🇬🇧 English Docs</strong></a>
+</p>
+
+<p align="center">
+  <sub>简体中文使用手册&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;English user manual</sub>
+</p>
 
