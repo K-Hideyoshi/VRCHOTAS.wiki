@@ -13,7 +13,3 @@
   <a href="Home-en"><strong>🇬🇧 English Docs</strong></a>
 </p>
 
-<p align="center">
-  <sub>简体中文使用手册&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;English user manual</sub>
-</p>
-
