@@ -1,31 +1,42 @@
-# VRCHOTAS Wiki
+<p align="center">
+  <br>
+  <img src="" alt="VRCHOTAS Banner" width="600">
+  <br>
+  <br>
+</p>
 
-[IMAGE: VRCHOTAS banner — a HOTAS joystick alongside a VR headset with virtual controllers visible in SteamVR]
+<h1 align="center">🎮 VRCHOTAS</h1>
+<h3 align="center"><em>HOTAS · Joystick → SteamVR Controller</em></h3>
 
----
-
-## 🌐 选择语言 / Choose Language
-
-| 语言 | Language |
-|------|----------|
-| 🇨🇳 [**中文文档**](Home-zh) | 简体中文使用手册 |
-| 🇬🇧 [**English Docs**](Home-en) | English user manual |
-
----
-
-### 关于 VRCHOTAS
-
-VRCHOTAS 是一款免费开源的 Windows 桌面软件，能将物理摇杆、HOTAS 系统或方向盘变为 SteamVR 虚拟控制器。
-
-### About VRCHOTAS
-
-VRCHOTAS is a free, open-source Windows desktop application that transforms physical joysticks, HOTAS systems, or steering wheels into SteamVR virtual controllers.
+<p align="center">
+  <br>
+</p>
 
 ---
 
-### 系统需求 / System Requirements
+<p align="center">
+  <br>
+</p>
 
-- Windows 10 / 11
-- SteamVR
-- 一个 DirectInput 游戏设备 / A DirectInput gaming device (HOTAS, joystick, steering wheel, gamepad)
+<table align="center">
+  <tr>
+    <td align="center" width="300">
+      <a href="Home-zh">
+        <h2>🇨🇳 中文文档</h2>
+        <p>简体中文使用手册</p>
+      </a>
+    </td>
+    <td align="center" width="300">
+      <a href="Home-en">
+        <h2>🇬🇧 English Docs</h2>
+        <p>English user manual</p>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <br>
+  <sub>Windows 10/11 · SteamVR · DirectInput Devices</sub>
+</p>
 
