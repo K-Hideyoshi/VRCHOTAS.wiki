@@ -1,6 +1,6 @@
 # Troubleshooting
 
-> [中文版](../zh/Troubleshooting)
+> [中文版](Troubleshooting-zh)
 
 ---
 

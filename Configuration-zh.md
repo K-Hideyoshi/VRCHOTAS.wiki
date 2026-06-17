@@ -1,6 +1,6 @@
 # 配置文件管理
 
-> [English Version](../en/Configuration)
+> [English Version](Configuration-en)
 
 ---
 

@@ -2,7 +2,7 @@
 
 这是 VRCHOTAS 最核心的功能页面。映射系统将你的物理设备动作转化为 VR 控制器输入。
 
-> [English Version](../en/Mapping-Guide)
+> [English Version](Mapping-Guide-en)
 
 ---
 
@@ -130,7 +130,7 @@
 - 线性速度 (X/Y/Z)：控制移动速度
 - 角速度 (X/Y/Z)：控制旋转速度
 
-> 💡 姿态映射通常配合[姿态预览窗口](Pose-Mapping)使用，实时查看效果。
+> 💡 姿态映射通常配合[姿态预览窗口](Pose-Mapping-zh)使用，实时查看效果。
 
 ---
 

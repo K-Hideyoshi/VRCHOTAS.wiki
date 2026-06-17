@@ -1,6 +1,6 @@
 # 计划中的功能
 
-> [English Version](../en/Planned-features)
+> [English Version](Planned-features-en)
 
 ---
 

@@ -1,6 +1,6 @@
 # Hotkey System
 
-> [中文版](../zh/Hotkeys)
+> [中文版](Hotkeys-zh)
 
 ---
 

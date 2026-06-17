@@ -1,6 +1,6 @@
 # VR Overlay
 
-> [中文版](../zh/VR-Overlay)
+> [中文版](VR-Overlay-zh)
 
 ---
 
@@ -24,7 +24,7 @@ The status indicator is a **small marker** always visible in your VR field of vi
 - When the master switch is **ON**, the indicator shows (mappings are working)
 - When the master switch is **OFF**, the indicator hides (mappings are paused)
 
-Through [Preferences](Preferences), you can customize the indicator's:
+Through [Preferences](Preferences-en), you can customize the indicator's:
 - Size
 - Opacity
 - Position in your field of view
@@ -42,7 +42,7 @@ Toasts are **brief popup text messages** that appear when:
 
 [IMAGE: Toast notification in VR showing "Config: VRChat-Flight loaded" text]
 
-Toasts disappear automatically after a few seconds. Through [Preferences](Preferences), you can adjust:
+Toasts disappear automatically after a few seconds. Through [Preferences](Preferences-en), you can adjust:
 - Display duration (1–30 seconds)
 - Text size
 - Background color and opacity
@@ -54,7 +54,7 @@ Toasts disappear automatically after a few seconds. Through [Preferences](Prefer
 
 If you open the SteamVR dashboard (system menu) while in VR, the overlay can **automatically hide** to avoid obstructing the dashboard interface.
 
-Enable this by checking **"Hide When Dashboard Visible"** in [Preferences](Preferences).
+Enable this by checking **"Hide When Dashboard Visible"** in [Preferences](Preferences-en).
 
 [IMAGE: Preferences window with "Hide When Dashboard Visible" checkbox highlighted]
 
@@ -62,4 +62,4 @@ Enable this by checking **"Hide When Dashboard Visible"** in [Preferences](Prefe
 
 ### Disabling the Overlay
 
-If you don't need the overlay, uncheck **"Enable Overlay"** in [Preferences](Preferences). When disabled, no VRCHOTAS content appears in the headset.
+If you don't need the overlay, uncheck **"Enable Overlay"** in [Preferences](Preferences-en). When disabled, no VRCHOTAS content appears in the headset.

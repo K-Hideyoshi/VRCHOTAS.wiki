@@ -1,6 +1,6 @@
 # Pose Mapping
 
-> [中文版](../zh/Pose-Mapping)
+> [中文版](Pose-Mapping-zh)
 
 ---
 
@@ -59,7 +59,7 @@ Control the VR controller's rotation:
 | **Pitch** | Rotate up/down (nod) |
 | **Roll** | Rotate around the forward axis (tilt head) |
 
-> 💡 The calculation order and reference coordinate system for rotations can be adjusted in [Preferences](Preferences).
+> 💡 The calculation order and reference coordinate system for rotations can be adjusted in [Preferences](Preferences-en).
 
 #### Velocity
 

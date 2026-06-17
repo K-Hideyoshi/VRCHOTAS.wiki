@@ -1,6 +1,6 @@
 # Configuration Profiles
 
-> [中文版](../zh/Configuration)
+> [中文版](Configuration-zh)
 
 ---
 

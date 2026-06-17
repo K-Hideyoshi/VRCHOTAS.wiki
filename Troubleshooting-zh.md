@@ -1,6 +1,6 @@
 # 故障排查
 
-> [English Version](../en/Troubleshooting)
+> [English Version](Troubleshooting-en)
 
 ---
 

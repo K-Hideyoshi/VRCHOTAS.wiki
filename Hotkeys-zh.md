@@ -1,6 +1,6 @@
 # 热键系统
 
-> [English Version](../en/Hotkeys)
+> [English Version](Hotkeys-en)
 
 ---
 

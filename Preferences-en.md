@@ -1,6 +1,6 @@
 # Preferences
 
-> [中文版](../zh/Preferences)
+> [中文版](Preferences-zh)
 
 ---
 
@@ -26,7 +26,7 @@ Each hotkey can be bound to:
 
 > ⚠️ You cannot bind a hotkey to an input source already used by a mapping — this prevents conflicts.
 
-👉 More details: [Hotkeys](Hotkeys)
+👉 More details: [Hotkeys](Hotkeys-en)
 
 ---
 
@@ -109,7 +109,7 @@ The status indicator is a small, always-visible marker in your field of view.
 - **Distance**: 0.2–2.0 meters (default 0.8 — how far the overlay appears from you)
 - **Size Scale**: 0.5–3.0× (default 1.2×)
 
-👉 More details: [VR Overlay](VR-Overlay)
+👉 More details: [VR Overlay](VR-Overlay-en)
 
 ---
 

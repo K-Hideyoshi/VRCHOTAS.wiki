@@ -1,6 +1,6 @@
 # 姿态映射
 
-> [English Version](../en/Pose-Mapping)
+> [English Version](Pose-Mapping-en)
 
 ---
 
@@ -59,7 +59,7 @@
 | **俯仰 (Pitch)** | 上下旋转（点头） |
 | **滚转 (Roll)** | 绕前方轴旋转（歪头） |
 
-> 💡 旋转的计算顺序和参考坐标系可以在[偏好设置](Preferences)中调整。
+> 💡 旋转的计算顺序和参考坐标系可以在[偏好设置](Preferences-zh)中调整。
 
 #### 速度 (Velocity)
 

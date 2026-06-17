@@ -1,6 +1,6 @@
 # Features Overview
 
-> [中文版](../zh/Features)
+> [中文版](Features-zh)
 
 ---
 
@@ -57,7 +57,7 @@ Mapping is the core functionality of VRCHOTAS. A **mapping** defines "which phys
 | 🔄 **Pose Reset** | One-click reset VR controller to anchor position |
 | ⌨️ **Keyboard Input** | Send physical inputs as keyboard key presses to specific windows |
 
-👉 Detailed tutorial: [Mapping Guide](Mapping-Guide)
+👉 Detailed tutorial: [Mapping Guide](Mapping-Guide-en)
 
 ---
 
@@ -74,7 +74,7 @@ Create multiple **mapping configuration profiles** to quickly switch between dif
 - **Set as Default** — Specify which config auto-loads at startup
 - **Config Folder** — Open the configuration files directory in one click
 
-👉 Details: [Configuration](Configuration)
+👉 Details: [Configuration](Configuration-en)
 
 ---
 
@@ -104,7 +104,7 @@ VRCHOTAS provides 3 global hotkeys so you can switch configurations or toggle ma
 
 Hotkeys can be bound to **keyboard combinations** (with Ctrl/Shift/Alt modifiers) or **game device buttons**.
 
-👉 Details: [Hotkeys](Hotkeys)
+👉 Details: [Hotkeys](Hotkeys-en)
 
 ---
 
@@ -121,7 +121,7 @@ When you're in VR, VRCHOTAS can display useful information in your field of view
 
 The overlay's position, size, color, and opacity are all customizable.
 
-👉 Details: [VR Overlay](VR-Overlay)
+👉 Details: [VR Overlay](VR-Overlay-en)
 
 ---
 
@@ -137,7 +137,7 @@ The Pose Preview window provides real-time visualization:
 - Euler angles (Yaw/Pitch/Roll)
 - Velocity vectors (Linear/Angular)
 
-👉 Details: [Pose Mapping](Pose-Mapping)
+👉 Details: [Pose Mapping](Pose-Mapping-en)
 
 ---
 

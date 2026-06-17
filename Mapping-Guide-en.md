@@ -2,7 +2,7 @@
 
 This is the core functionality page of VRCHOTAS. The mapping system transforms your physical device actions into VR controller inputs.
 
-> [中文版](../zh/Mapping-Guide)
+> [中文版](Mapping-Guide-zh)
 
 ---
 
@@ -130,7 +130,7 @@ Control the VR controller's 3D position and rotation using physical axes.
 - Linear velocity (X/Y/Z): control movement speed
 - Angular velocity (X/Y/Z): control rotation speed
 
-> 💡 Pose mappings are best used with the [Pose Preview window](Pose-Mapping) to see the effect in real time.
+> 💡 Pose mappings are best used with the [Pose Preview window](Pose-Mapping-en) to see the effect in real time.
 
 ---
 
